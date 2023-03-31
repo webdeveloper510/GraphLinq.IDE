@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node ./node_modules/parcel-bundler/bin/cli.js index.html",
-    "build": "node ./node_modules/parcel-bundler/bin/cli.js build index.html",
+    "start": "node init && node ./node_modules/parcel-bundler/bin/cli.js index.html",
+    "build": "node init && node ./node_modules/parcel-bundler/bin/cli.js build index.html",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
